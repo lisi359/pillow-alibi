@@ -1,5 +1,6 @@
 // The Pillow's Alibi — one funny line, at most 160 characters.
-// The pillow pleads its case: years of drool, nine minutes of interest.
+// The pillow pleads its case in court: six years of drool on the stand,
+// and the nine minutes it kept him asleep were only the interest coming due.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
